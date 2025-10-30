@@ -1,0 +1,42 @@
+[
+  {
+    "task_name": "asana_create_project",
+    "goal": "Create a new blank project in Asana named 'Harrys Asana Project'.",
+    "start_url": "https://app.asana.com"
+  },
+  {
+    "task_name": "linear_create_project",
+    "goal": "Create a new project in Linear named 'Harrys Linear Project' with the description 'Dummy description for the project' and summary 'Dummy summary for the project'.",
+    "start_url": "https://linear.app"
+  },
+  {
+    "task_name": "notion_create_page",
+    "goal": "Create a new page in Notion named 'Harrys Notion Page'.",
+    "start_url": "https://notion.so"
+  },
+  {
+    "task_name": "linear_create_issue",
+    "goal": "Create a new issue in Linear named 'Harrys Linear Issue'.",
+    "start_url": "https://linear.app"
+  },
+  {
+    "task_name": "asana_create_task_in_project",
+    "goal": "Create a new task named 'Harrys Asana Task' in the 'Harrys Asana Project' project in Asana.",
+    "start_url": "https://app.asana.com"
+  },
+  {
+    "task_name": "linear_change_display_setting",
+    "goal": "Change the display setting from List to Board view in Linear workspace.",
+    "start_url": "https://linear.app"
+  },
+  {
+    "task_name": "invite_user_to_asana_workspace",
+    "goal": "Invite a new user to the Asana workspace with the email 'rony@example.com' for the 'Harrys Asana Project' project.",
+    "start_url": "https://app.asana.com"
+  },
+  {
+    "task_name": "notion_change_workspace_name",
+    "goal": "Change the workspace name to Softlight Demo in Notion workspace.",
+    "start_url": "https://notion.so"
+  }
+]
